@@ -15,6 +15,14 @@ The current distribution is a signed ARM64 Android APK. Android and the backend
 are the active testing targets; iOS distribution and testing are outside current
 scope. Existing iOS-compatible source is retained for future work.
 
+## Mobile demo
+
+Dearly lets you create a private digital time capsule, add recipients, and schedule when they can open it.
+
+- **Screenshots:** Pending. Planned views include sign-in, capsule drafts, and scheduling.
+- **Screen recording:** Pending. The walkthrough will use sample data to show creating and scheduling a capsule.
+- **Android APK:** Download link pending. The current build targets ARM64 Android devices.
+
 ## Features
 
 - Phone-number sign-in through WhatsApp OTP; verified profile email linking.
